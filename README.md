@@ -1,6 +1,6 @@
 # 1le33et7 Browser
 
-**Public Beta 1.0** · Windows 11 x64 · C# and Rust · Microsoft Edge WebView2
+**Public Beta 1.1** · Windows 11 x64 · C# and Rust · Microsoft Edge WebView2
 
 A desktop browser with two layouts, a floating video player and controls for how much work background tabs do. Switch between Original and Classic without reopening your tabs.
 
@@ -8,12 +8,12 @@ A desktop browser with two layouts, a floating video player and controls for how
 
 ## Install
 
-1. Open **Releases** on the repository page and select **Public Beta 1.0**. GitHub labels this build as a pre-release.
-2. Download `1le33et7-Beta-1.0-x64.exe` and `SHA256SUMS.txt` into the same folder.
+1. Open **Releases** on the repository page and select **Public Beta 1.1**. GitHub labels this build as a pre-release.
+2. Download `1le33et7-Beta-1.1-x64.exe` and `SHA256SUMS.txt` into the same folder.
 3. In PowerShell, check the downloaded installer before running it.
 
 ```powershell
-Get-FileHash .\1le33et7-Beta-1.0-x64.exe -Algorithm SHA256
+Get-FileHash .\1le33et7-Beta-1.1-x64.exe -Algorithm SHA256
 Get-Content .\SHA256SUMS.txt
 ```
 

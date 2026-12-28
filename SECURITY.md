@@ -1,6 +1,6 @@
 # Security and privacy
 
-Public Beta 1.0 is a testing release. It has no Windows Authenticode signature and has not undergone an independent security audit. The optional update verifier checks separately signed packages. No online update feed is configured in this release. Check Releases for new versions. Keep Windows and the WebView2 Evergreen Runtime current.
+Public Beta 1.1 is a testing release. It has no Windows Authenticode signature and has not undergone an independent security audit. The optional update verifier checks separately signed packages. No online update feed is configured in this release. Check Releases for new versions. Keep Windows and the WebView2 Evergreen Runtime current.
 
 ## Local data
 

@@ -9,7 +9,7 @@ using System.Runtime.InteropServices;
 using System.Diagnostics;
 using System.Collections.Generic;
 [assembly:AssemblyProduct("1le33et7 Desktop")]
-[assembly:AssemblyVersion("17.0.1.0")]
+[assembly:AssemblyVersion("17.0.2.0")]
 [assembly:AssemblyTitle("1le33et7 Setup")]
 class Installer {
  const string App="1le33et7",Handler="LeetBrowser.Url.10";
@@ -42,7 +42,7 @@ class Installer {
   Write(Caps+@"\Startmenu","StartMenuInternet",App);
   foreach(var protocol in new[]{"http","https"})Write(Caps+@"\URLAssociations",protocol,Handler);
   Write(Reg,App,Caps);
-  Write(Entry,"DisplayName",App+" Browser");Write(Entry,"DisplayVersion","17.0.1");
+  Write(Entry,"DisplayName",App+" Browser");Write(Entry,"DisplayVersion","17.0.2");
   Write(Entry,"DisplayIcon",Quote(exe)+",0");Write(Entry,"InstallLocation",folder);
   Write(Entry,"UninstallString",Quote(remove)+" --uninstall");Write(Entry,"NoModify",1);Write(Entry,"NoRepair",1);
   Write(Entry,"EstimatedSize",(int)(files.Sum(f=>new FileInfo(Path.Combine(folder,f)).Length)/1024));
@@ -106,7 +106,7 @@ class Installer {
  static bool Confirm(bool removing){
   using(var w=new Form{Text="1le33et7",Font=new Font("Segoe UI",10),BackColor=Color.FromArgb(22,20,24),ForeColor=Color.White,ClientSize=new Size(530,275),StartPosition=FormStartPosition.CenterScreen,FormBorderStyle=FormBorderStyle.FixedDialog,MaximizeBox=false,MinimizeBox=false}){
    w.Controls.Add(new Label{Text=removing?"Uninstall 1le33et7":"Install 1le33et7",Font=new Font("Segoe UI Semibold",21),AutoSize=true,Location=new Point(24,22)});
-   w.Controls.Add(new Label{Text=removing?"The app, Start menu shortcut and browser registration will be removed. Your bookmarks, settings, site data and downloaded files will stay on this PC.":"Windows 11   /   Public Beta 1.0   /   Current user only\n\nAdds a Start menu shortcut and lists 1le33et7 in Default apps. Your current browser stays the default.\n\n"+folder,Bounds=new Rectangle(29,78,475,132)});
+   w.Controls.Add(new Label{Text=removing?"The app, Start menu shortcut and browser registration will be removed. Your bookmarks, settings, site data and downloaded files will stay on this PC.":"Windows 11   /   Public Beta 1.1   /   Current user only\n\nAdds a Start menu shortcut and lists 1le33et7 in Default apps. Your current browser stays the default.\n\n"+folder,Bounds=new Rectangle(29,78,475,132)});
    var yes=new Button{Text=removing?"Uninstall":"Install",FlatStyle=FlatStyle.Flat,BackColor=Color.FromArgb(246,197,214),ForeColor=Color.Black,Bounds=new Rectangle(379,216,122,37),DialogResult=DialogResult.OK};
    var no=new Button{Text="Cancel",FlatStyle=FlatStyle.Flat,Bounds=new Rectangle(257,216,110,37),DialogResult=DialogResult.Cancel};
    w.Controls.AddRange(new Control[]{yes,no});w.CancelButton=no;w.AcceptButton=removing?no:yes;

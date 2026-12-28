@@ -9,7 +9,7 @@ using Microsoft.Web.WebView2.WinForms;
 using System.Reflection;
 [assembly:AssemblyTitle("1le33et7")]
 [assembly:AssemblyProduct("1le33et7 Browser")]
-[assembly:AssemblyVersion("17.0.1.0")]
+[assembly:AssemblyVersion("17.0.2.0")]
 partial class Browser {
  static void Check(bool ok,string name){if(!ok)throw new Exception("Failed "+name);Log("OK "+name);}
  async Task ConsumerTests(){

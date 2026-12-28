@@ -270,9 +270,14 @@ body.large #drawer :is(button,input,textarea,select,p,h3,.entry),body.large #nav
 body.large #drawer button{min-height:40px;height:auto;white-space:normal;overflow-wrap:anywhere}
 body.contrast :is(#drawer,#drawer section,#drawer article,#nav,#strip,#rail,#home,header,body){background:#000!important;color:#fff!important}
 body.contrast :is(button,input,select,textarea,.tab,p,h2,h3,.clip,small,#classicName){color:#fff!important;background:#000!important;opacity:1!important;border-color:#fff!important}
-body.contrast :is(.current,button.on,button:hover){outline:2px solid #ffdf57;outline-offset:-2px}
-:focus-visible,body.contrast :focus-visible{outline:3px solid #ffd45e!important;outline-offset:-3px!important;box-shadow:inset 0 0 0 4px #181818!important}
-@media (forced-colors:none){#home #query:focus{outline:none!important;box-shadow:none!important}}
+body.contrast :is(.current,button.on,button:hover){outline:2px solid #fff;outline-offset:-2px}
+@media (forced-colors:none){
+ :focus-visible,.classic #address:focus{outline:none!important;box-shadow:none!important}
+ :where(button,[role=tab],a):focus-visible{background-color:#ffffff12;color:var(--accent)}
+ .classic :where(button,[role=tab],a):focus-visible{background-color:#172c4610}
+ body.contrast :focus-visible{outline:2px solid #fff!important;outline-offset:-2px}
+ body.contrast #home #query:focus{outline:none!important}
+}
 @media (forced-colors:active){:focus-visible{outline:3px solid Highlight!important}.tab.current{border:2px solid Highlight}}
 </style>
 <body><div id="art"></div>

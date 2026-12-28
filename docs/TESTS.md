@@ -4,6 +4,8 @@
 
 These measurements used the v17 release candidate. Public Beta 1.0 is a repackaged build with updated version labels, license notices and remapped compiler paths. The benchmark was not repeated for packaging changes. The beta passed the targeted Windows security and stability checks. The installer has no Windows publisher signature.
 
+Public Beta 1.1 changes interface focus styling and version labels. The following benchmarks are unchanged and have not been repeated for this update.
+
 ## Final benchmark
 
 The 50-tab test used about 54% less private resident RAM than Edge but just 3% less private commit. The difference matters because committed memory includes pages outside physical RAM. At the start of that measurement, 19 tabs were asleep in v17. Edge had no reported sleeping tabs. After closing 49 tabs, Edge used less resident memory.

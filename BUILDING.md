@@ -1,4 +1,4 @@
-# Building Public Beta 1.0
+# Building Public Beta 1.1
 
 ## Windows 11 x64
 
@@ -12,7 +12,7 @@ Build.cmd
 setup\Package.cmd
 ```
 
-Check each command for errors. Build.cmd downloads a pinned Microsoft WebView2 SDK package, verifies SHA-256, builds the two Rust libraries, generates the dependency notices and compiles the browser. The package step builds the updater, uninstaller and per-user installer. Internet access is needed for NuGet and crates.io. The output files are `1le33et7.exe` and `1le33et7-Beta-1.0-x64.exe`. No signing keys are required for an unsigned build.
+Check each command for errors. Build.cmd downloads a pinned Microsoft WebView2 SDK package, verifies SHA-256, builds the two Rust libraries, generates the dependency notices and compiles the browser. The package step builds the updater, uninstaller and per-user installer. Internet access is needed for NuGet and crates.io. The output files are `1le33et7.exe` and `1le33et7-Beta-1.1-x64.exe`. No signing keys are required for an unsigned build.
 
 The distributed beta uses the Windows GNU toolchain for the filter library and an existing build of the small native core. The documented MSVC build targets the same APIs. Compiler versions, toolchain choice and timestamps can change binary hashes. Do not expect a byte-identical build.
 

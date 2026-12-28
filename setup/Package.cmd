@@ -10,5 +10,5 @@ call setup\Sign.cmd Update.exe || exit /b 1
 call setup\Sign.cmd setup\Remove.exe || exit /b 1
 set "args="
 for %%i in (1le33et7.exe Update.exe LeetCore.dll LeetGuard.dll WebView2Loader.dll Microsoft.Web.WebView2.Core.dll Microsoft.Web.WebView2.WinForms.dll LICENSE Brave-LICENSE.txt WebView2-LICENSE.txt ThirdParty-LICENSE.txt *OFL.txt README.txt ui\*.ttf ui\rose.png ui\leet.png ui\shell.html ui\shell.js setup\Remove.exe) do set "args=!args! /resource:%%i,package.%%~nxi"
-"%cc%" %common% !args! /out:1le33et7-Beta-1.0-x64.exe setup\Installer.cs || exit /b 1
-call setup\Sign.cmd 1le33et7-Beta-1.0-x64.exe || exit /b 1
+"%cc%" %common% !args! /out:1le33et7-Beta-1.1-x64.exe setup\Installer.cs || exit /b 1
+call setup\Sign.cmd 1le33et7-Beta-1.1-x64.exe || exit /b 1
